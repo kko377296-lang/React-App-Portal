@@ -1,0 +1,7 @@
+node_modules/
+backend/.env
+frontend/.env
+uploads/
+backend/uploads/
+backend/private_uploads/
+backend/pdfbox-extractor/target/
